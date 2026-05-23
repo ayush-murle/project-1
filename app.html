@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Portrait - All in One</title>
+    <style>
+        .section { display: none; }
+        .section.active { display: block; }
+        .nav-btn { padding: 10px 20px; margin: 5px; cursor: pointer; background-color: #4CAF50; color: white; border: none; border-radius: 4px; font-size: 16px; }
+        .nav-btn:hover { background-color: #45a049; }
+        .nav-tabs { text-align: center; margin-bottom: 20px; }
+    </style>
+</head>
+
+<body>
+
+<!-- HOME PAGE -->
+<div id="home" class="section active">
+    <center>
+        <br><br><br>
+        <table>
+            <tr>
+                <td align="center">
+                    <br><br>
+                    <font size="7">
+                        <h3>
+                            <b>PSK TECHNOLOGIES PVT. LMT</b>
+                        </h3>
+                    </font>
+                    <font size="6">
+                        <h4>
+                            <b>ATTENDANCE PORTRAIT</b>
+                        </h4>
+                    </font>
+                    <br><br><br>
+                    <table width="70%" cellpadding="25">
+                        <tr align="center">
+                            <td>
+                                <button class="nav-btn" onclick="showSection('student')">STUDENT</button>
+                            </td>
+                            <td></td>
+                            <td>
+                                <button class="nav-btn" onclick="showSection('trainer')">TRAINER</button>
+                            </td>
+                            <td></td>
+                            <td>
+                                <button class="nav-btn" onclick="showSection('employer')">EMPLOYER</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><br></td>
+                        </tr>
+                        <tr align="center">
+                            <td>
+                                <button class="nav-btn" onclick="showSection('signin')">SIGN IN</button>
+                            </td>
+                            <td></td>
+                            <td>
+                                <button class="nav-btn" onclick="showSection('contact')">CONTACT</button>
+                            </td>
+                            <td></td>
+                            <td>
+                                <button class="nav-btn" onclick="showSection('address')">ADDRESS</button>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </center>
+</div>
+
+<!-- STUDENT REGISTRATION -->
+<div id="student" class="section">
+    <center>
+        <button class="nav-btn" onclick="showSection('home')">← Back to Home</button>
+        <font size="7">
+            <b>Student Registration Form</b>
+        </font>
+        <br><br>
+        <form style="font-size: 25px;">
+            <table cellpadding="12">
+                <tr>
+                    <td><b>Name</b></td>
+                    <td>
+                        <input type="text" name="sname">
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Email</b></td>
+                    <td>
+                        <input type="email" name="email">
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Date of Birth</b></td>
+                    <td>
+                        <input type="date" name="dob">
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Course</b></td>
+                    <td>
+                        <select name="course">
+                            <option>Linux</option>
+                            <option>Cloud Computing</option>
+                            <option>Mongo DB</option>
+                            <option>PHP</option>
+                            <option>UI</option>
+                            <option>Express JS</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Qualification</b></td>
+                    <td>
+                        <select name="qualification">
+                            <option>BCA / MCA</option>
+                            <option>BSC</option>
+                            <option>B-Tech</option>
+                            <option>Poly</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Gender</b></td>
+                    <td>
+                        <input type="radio" name="gender"> Male
+                        <input type="radio" name="gender"> Female
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>DOJ</b></td>
+                    <td>
+                        <input type="date" name="doj">
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Username</b></td>
+                    <td>
+                        <input type="text" name="username">
+                    </td>
+                </tr>
+                <tr>
+                    <td><b>Password</b></td>
+                    <td>
+                        <input type="password" name="password">
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <button class="nav-btn" type="button" onclick="alert('Saved!')">Save</button>
+                        <button class="nav-btn" type="button" onclick="showSection('home')">Cancel</button>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </center>
+</div>
+
+<!-- TRAINER REGISTRATION -->
+<div id="trainer" class="section">
+    <center>
+        <button class="nav-btn" onclick="showSection('home')">← Back to Home</button>
+        <br><br>
+        <table>
+            <tr>
+                <td align="center">
+                    <font size="7">
+                        <b>Trainer Registration</b>
+                    </font>
+                    <br><br>
+                    <table cellpadding="12" style="font-size: 25px;">
+                        <tr>
+                            <td><b>Name</b></td>
+                            <td><input type="text"></td>
+                        </tr>
+                        <tr>
+                            <td><b>Email</b></td>
+                            <td><input type="email"></td>
+                        </tr>
+                        <tr>
+                            <td><b>DOJ</b></td>
+                            <td><input type="date"></td>
+                        </tr>
+                        <tr>
+                            <td><b>Qualification</b></td>
+                            <td>
+                                <select>
+                                    <option>MTECH / MCA</option>
+                                    <option>BTECH</option>
+                                    <option>MCA</option>
+                                    <option>BCA</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>Gender</b></td>
+                            <td>
+                                <input type="radio" name="g"> Male
+                                <input type="radio" name="g"> Female
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>Current Designation</b></td>
+                            <td><input type="text"></td>
+                        </tr>
+                        <tr>
+                            <td><b>Work Experience</b></td>
+                            <td>
+                                <select>
+                                    <option>1 Year</option>
+                                    <option>2 Years</option>
+                                    <option>3 Years</option>
+                                    <option>4 Years</option>
+                                    <option>5 Years</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>Address</b></td>
+                            <td><textarea></textarea></td>
+                        </tr>
+                        <tr>
+                            <td><b>Username</b></td>
+                            <td><input type="text"></td>
+                        </tr>
+                        <tr>
+                            <td><b>Password</b></td>
+                            <td><input type="password"></td>
+                        </tr>
+                        <tr align="center">
+                            <td colspan="2">
+                                <button class="nav-btn" type="button" onclick="alert('Saved!')">SAVE</button>
+                                &nbsp;&nbsp;&nbsp;
+                                <button class="nav-btn" type="button" onclick="showSection('home')">CANCEL</button>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </center>
+</div>
+
+<!-- SIGN IN -->
+<div id="signin" class="section">
+    <center>
+        <button class="nav-btn" onclick="showSection('home')">← Back to Home</button>
+        <br><br>
+        <table>
+            <tr>
+                <td align="center">
+                    <br><br>
+                    <font size="7">
+                        <b>STUDENT LOGIN</b>
+                    </font>
+                    <br><br><br><br>
+                    <table cellpadding="35">
+                        <tr>
+                            <td>
+                                <font size="7">
+                                    <b>NAME -</b>
+                                </font>
+                            </td>
+                            <td>
+                                <input type="text" size="40">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <font size="7">
+                                    <b>PASSWORD -</b>
+                                </font>
+                            </td>
+                            <td>
+                                <input type="password" size="40">
+                            </td>
+                        </tr>
+                    </table>
+                    <br><br><br>
+                    <table width="50%">
+                        <tr align="center">
+                            <td>
+                                <button class="nav-btn" onclick="showSection('dashboard')">LOGIN</button>
+                            </td>
+                            <td>
+                                <button class="nav-btn" onclick="showSection('home')">CANCEL</button>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </center>
+</div>
+
+<!-- DASHBOARD -->
+<div id="dashboard" class="section">
+    <center>
+        <button class="nav-btn" onclick="showSection('home')">← Back to Home</button>
+        <br><br>
+        <h1>Hi Welcome to Dashboard</h1>
+    </center>
+</div>
+
+<!-- PLACEHOLDER SECTIONS -->
+<div id="employer" class="section">
+    <center>
+        <button class="nav-btn" onclick="showSection('home')">← Back to Home</button>
+        <br><br>
+        <h2>Employer Registration Coming Soon</h2>
+    </center>
+</div>
+
+<div id="contact" class="section">
+    <center>
+        <button class="nav-btn" onclick="showSection('home')">← Back to Home</button>
+        <br><br>
+        <h2>Contact Information Coming Soon</h2>
+    </center>
+</div>
+
+<div id="address" class="section">
+    <center>
+        <button class="nav-btn" onclick="showSection('home')">← Back to Home</button>
+        <br><br>
+        <h2>Address Information Coming Soon</h2>
+    </center>
+</div>
+
+<script>
+    function showSection(sectionId) {
+        // Hide all sections
+        var sections = document.getElementsByClassName('section');
+        for (var i = 0; i < sections.length; i++) {
+            sections[i].classList.remove('active');
+        }
+        // Show the selected section
+        document.getElementById(sectionId).classList.add('active');
+    }
+</script>
+
+</body>
+</html>
